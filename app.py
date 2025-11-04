@@ -1009,17 +1009,7 @@ with tabs[6]:
 # ================================================================
 # --- CONCLUSIÓN ---
 # ================================================================
-st.markdown("---")
-st.markdown("""
-💡 **Conclusión:**  
-Este dashboard avanzado te permite explorar en profundidad el mundo Pokémon desde múltiples perspectivas:
-- 📊 **Análisis estadístico** completo de todas las variables
-- 🌍 **Distribución geográfica** y patrones regionales  
-- ⚔️ **Comparaciones de combate** y arquetipos estratégicos
-- 🏆 **Rankings personalizados** según tus criterios
 
-¡Explora, compara y descubre quién sería tu Pokémon ideal para cualquier situación! ⚡
-""")
 
 # Footer con información adicional
 st.sidebar.markdown("---")
